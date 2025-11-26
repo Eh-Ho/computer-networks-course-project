@@ -1,0 +1,22 @@
+# Python Bytecode
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+__MACOSX/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Security / Certs (Optional: Uncomment to block upload)
+*.key
+*.crt
+*.csr
